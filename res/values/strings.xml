@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CloudStorage</string>
+    <string name="action_settings">Настройки</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="title_activity_login">Вход</string>
+    <string name="title_activity_file_list">Файлы</string>
+    <string name="login">Войти</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="username">Имя пользователя</string>
+    <string name="go_to_register">Нет аккаунта? Зарегистрируйтесь</string>
+    <string name="go_to_login">Уже есть аккаунт? Войдите</string>
+    <string name="empty_folder">Папка пуста</string>
+    <string name="loading">Загрузка...</string>
+    <string name="refresh">Обновить</string>
+    <string name="logout">Выйти</string>
+</resources>
